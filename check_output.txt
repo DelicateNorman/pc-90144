@@ -1,0 +1,13 @@
+integer ranks covered: 18355 dyadic one-rank overextensions blocked: 392
+dyadic counts checked: 50176
+qutrit rank six not certified
+n 3 rank 5 NPT form -109/69 exact mean and summand ranks OK
+proposal verifier: valid accepted, four controls rejected
+n 4 rank 6 NPT form -75/46 exact mean and summand ranks OK
+proposal verifier: valid accepted, four controls rejected
+n 5 rank 6 NPT form -188/115 exact mean and summand ranks OK
+proposal verifier: valid accepted, four controls rejected
+n 6 rank 8 NPT form -5/3 exact mean and summand ranks OK
+proposal verifier: valid accepted, four controls rejected
+n 8 rank 10 NPT form -155/92 exact mean and summand ranks OK
+proposal verifier: valid accepted, four controls rejected
